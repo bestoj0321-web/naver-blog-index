@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bestoj0321-web.github.io/naver-blog-index/sitemap.xml
